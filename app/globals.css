@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --color-court-50:  #f2fbf4;
+  --color-court-100: #dff6e4;
+  --color-court-200: #bfeccb;
+  --color-court-300: #8dd9a4;
+  --color-court-400: #55bf76;
+  --color-court-500: #2fa257;
+  --color-court-600: #218344;
+  --color-court-700: #1c6839;
+  --color-court-800: #1a5330;
+  --color-court-900: #17452a;
+  --color-court-950: #072615;
+
+  --color-ink-50:  #f6f7f8;
+  --color-ink-100: #eceef1;
+  --color-ink-200: #d5dae1;
+  --color-ink-300: #b0bac6;
+  --color-ink-400: #8494a6;
+  --color-ink-500: #65778b;
+  --color-ink-600: #506073;
+  --color-ink-700: #424e5e;
+  --color-ink-800: #3a434f;
+  --color-ink-900: #343b45;
+  --color-ink-950: #22272e;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --border: #e6e9ee;
+  --text: #1a1f26;
+  --muted: #65778b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #262d38;
+    --text: #e8ecf1;
+    --muted: #96a2b3;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+@utility surface {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+@utility muted {
+  color: var(--muted);
+}
